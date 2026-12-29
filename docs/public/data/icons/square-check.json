@@ -1,7 +1,7 @@
 {
   "title": "Square check",
-  "categories": [],
-  "tags": [],
+  "categories": ["alerts", "shapes"],
+  "tags": ["checkbox", "checkmark", "confirm", "done", "selected"],
   "created": "1.0.0",
   "updated": "1.0.0"
 }

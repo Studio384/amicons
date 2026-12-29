@@ -4,7 +4,7 @@ import {
   aiAmicons,
   aiArrowUp,
   aiAsterisk,
-  aiBel,
+  aiBell,
   aiBold,
   aiBook,
   aiChartPie,
@@ -49,7 +49,7 @@ const categories = [
   {
     slug: "alerts",
     title: "Alerts",
-    icon: aiBel,
+    icon: aiBell,
   },
   {
     slug: "arrows",
