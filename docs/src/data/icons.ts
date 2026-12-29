@@ -1256,8 +1256,8 @@ const icons = [
   },
   {
     component: 'aiDiamonds',
-    categories: [],
-    tags: [],
+    categories: ["shapes","design"],
+    tags: ["rhombus","components","pattern"],
     slug: 'diamonds',
     icon: aiDiamonds
   },
@@ -1935,8 +1935,8 @@ const icons = [
   },
   {
     component: 'aiInput',
-    categories: [],
-    tags: [],
+    categories: ["writing","text-formatting"],
+    tags: ["text field","text box","form","cursor","rename"],
     slug: 'input',
     icon: aiInput
   },
@@ -2187,8 +2187,8 @@ const icons = [
   },
   {
     component: 'aiMacosFinder',
-    categories: [],
-    tags: [],
+    categories: ["brands"],
+    tags: ["apple","mac","file manager","software"],
     slug: 'macos-finder',
     icon: aiMacosFinder
   },
@@ -3083,8 +3083,8 @@ const icons = [
   },
   {
     component: 'aiSquareCheck',
-    categories: [],
-    tags: [],
+    categories: ["alerts","shapes"],
+    tags: ["checkbox","checkmark","confirm","done","selected"],
     slug: 'square-check',
     icon: aiSquareCheck
   },
