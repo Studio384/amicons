@@ -1,8 +1,7 @@
 import mdx from "@mdx-js/rollup";
 import tailwindcss from "@tailwindcss/vite";
 import { devtools } from "@tanstack/devtools-vite";
-import react from "@vitejs/plugin-react-swc";
-import ReactCompiler from "babel-plugin-react-compiler";
+import react from "@vitejs/plugin-react";
 import * as path from "path";
 import rehypePrettyCode from "rehype-pretty-code";
 import remarkFrontmatter from "remark-frontmatter";
@@ -31,13 +30,12 @@ const localAmicons: Plugin = {
 export default defineConfig({
   plugins: [
     localAmicons,
-    [ReactCompiler],
     mdx({
       remarkPlugins: [remarkFrontmatter, [remarkMdxFrontmatter, { name: "frontmatter" }]],
       rehypePlugins: [[rehypePrettyCode, { theme: "dark-plus" }]],
     }),
     tailwindcss(),
-    react(),
+    react({ compiler: true }),
     devtools(),
     visualizer({
       title: "Package size",
