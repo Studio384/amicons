@@ -8,11 +8,29 @@ import rehypePrettyCode from "rehype-pretty-code";
 import remarkFrontmatter from "remark-frontmatter";
 import remarkMdxFrontmatter from "remark-mdx-frontmatter";
 import { visualizer } from "rollup-plugin-visualizer";
-import { defineConfig } from "vite";
+import { defineConfig, type Plugin } from "vite";
+
+const amiconsDist = path.resolve(__dirname, "../amicons/dist");
+
+const localAmicons: Plugin = {
+  name: "local-amicons",
+  apply: "serve",
+  config: () => ({
+    resolve: {
+      alias: [
+        { find: /^@studio384\/amicons$/, replacement: path.join(amiconsDist, "index.js") },
+        { find: /^@studio384\/amicons\/amicons\.css$/, replacement: path.join(amiconsDist, "amicons.css") },
+      ],
+      dedupe: ["react", "react-dom"],
+    },
+    server: { fs: { allow: [__dirname, amiconsDist] } },
+  }),
+};
 
 // https://vitejs.dev/config/
 export default defineConfig({
   plugins: [
+    localAmicons,
     [ReactCompiler],
     mdx({
       remarkPlugins: [remarkFrontmatter, [remarkMdxFrontmatter, { name: "frontmatter" }]],

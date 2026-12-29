@@ -1,0 +1,7 @@
+{
+  "title": "Music list",
+  "categories": ["media", "files"],
+  "tags": ["audio", "sound", "playlist", "queue", "songs"],
+  "created": "1.0.0",
+  "updated": "1.0.0"
+}
