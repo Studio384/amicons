@@ -85,7 +85,7 @@ export default function Footer() {
           >
             Studio <span className="bg-linear-to-r from-[#78b500] to-[#00b573] bg-clip-text text-transparent">384</span>
           </a>
-          <p className="text-sm">&copy; 2021-2026</p>
+          <p className="text-sm">&copy; 2021-2027</p>
         </div>
       </div>
     </footer>
