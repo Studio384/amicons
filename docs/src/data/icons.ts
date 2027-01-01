@@ -1,4 +1,4 @@
-import { ai0, ai1, ai2, ai3, ai4, ai5, ai6, ai7, ai8, ai9, aiAGum, aiA, aiAddressBook, aiAlarmClock, aiAlbum, aiAlignCenter, aiAlignContentCenter, aiAlignContentEnd, aiAlignContentStart, aiAlignJustify, aiAlignLeft, aiAlignRight, aiAmicons, aiAngleDown, aiAngleLeft, aiAngleRight, aiAngleUp, aiAnglesX, aiAnglesY, aiAppleAppStore, aiApple, aiArrowDownArrowUp, aiArrowDownFromCloud, aiArrowDownShortWide, aiArrowDownToLine, aiArrowDownWideShort, aiArrowDown, aiArrowLeftArrowRight, aiArrowLeftFromBracket, aiArrowLeftToBracket, aiArrowLeftToLine, aiArrowLeft, aiArrowPointer, aiArrowRightFromBracket, aiArrowRightFromFile, aiArrowRightFromSmartphone, aiArrowRightProhibited, aiArrowRightToBracketClock, aiArrowRightToBracket, aiArrowRightToFile, aiArrowRightToLine, aiArrowRight, aiArrowRotateLeft, aiArrowRotateRight, aiArrowSplitRight, aiArrowSplitUpAndRight, aiArrowUpRightFromSquare, aiArrowUpShortWide, aiArrowUpToCloud, aiArrowUpToLine, aiArrowUpWideShort, aiArrowUp, aiArrowsDownLeftRightUpCenter, aiArrowsRotateRight, aiArrowsUpRightAndDownLeftFromCenter, aiArrowsUpRightAndDownLeftToCenter, aiAsterisk, aiAt, aiAzure, aiB, aiBackspace, aiBackward, aiBarsStaggered, aiBarsUneven, aiBars, aiBatteryCharging, aiBatteryEmpty, aiBatteryExclamation, aiBatteryFull, aiBatteryHalf, aiBatteryLow, aiBatteryQuarter, aiBatterySlash, aiBatteryThreeQuarter, aiBeer, aiBellRing, aiBell, aiBicycle, aiBlf, aiBluesky, aiBold, aiBolt, aiBookBookmark, aiBookOpen, aiBook, aiBoxArchive, aiBoxOpenFull, aiBox, aiBracketsCurly, aiBroom, aiBug, aiBuilding, aiBurgerGlass, aiC, aiCalculator, aiCalendarArrowToDay, aiCalendarClock, aiCalendarDay, aiCalendarRangeClock, aiCalendarRange, aiCalendarStars, aiCalendarWeek, aiCalendar, aiCamera, aiCampfire, aiCarSide, aiCar, aiChainSlash, aiChain, aiChalkboardPerson, aiChangeWindows, aiChartPie, aiCheck, aiChevronDown, aiChevronLeft, aiChevronRight, aiChevronUp, aiChrome, aiCircleCheck, aiCircleDashed, aiCircleExclamation, aiCircleHalfInner, aiCircleHalf, aiCircleInfo, aiCirclePerson, aiCirclePlus, aiCircleQuestion, aiCircleRadio, aiCircleXmark, aiCircle, aiCity, aiClipboard, aiClockPause, aiClockRotateLeft, aiClockSlash, aiClock, aiCloudDrizzle, aiCloudFog, aiCloudHail, aiCloudLightning, aiCloudMoon, aiCloudRain, aiCloudSnow, aiCloudSoftphone, aiCloudSun, aiCloud, aiCodeBranchUp, aiCodeBranch, aiCode, aiCodeblock, aiCoin, aiColumns2, aiColumns3, aiCommand, aiCompactDisc, aiCompare, aiCompassDrafting, aiCompass, aiCompress, aiComputerMouseScrollWheel, aiComputerMouse, aiCopy, aiCreditCard, aiCrop, aiCursor, aiD, aiDevices, aiDiagram, aiDiamonds, aiDiceFive, aiDiceFour, aiDiceOne, aiDiceSix, aiDiceThree, aiDiceTwo, aiDice, aiDisplayCam, aiDisplay, aiDollar, aiDoor, aiDroplet, aiE, aiEarth, aiEclipse, aiEdge, aiEllipsisH, aiEllipsisV, aiEnvelopeOpen, aiEnvelope, aiEthernet, aiEuro, aiExpandRectangle, aiExpand, aiExport, aiEyeSlash, aiEye, aiF, aiFacebookMessenger, aiFacebook, aiFanvil, aiFastBackward, aiFastForward, aiFax, aiFileAudio, aiFileExcel, aiFilePowerpoint, aiFileText, aiFileWord, aiFileZip, aiFile, aiFilesList, aiFiles, aiFilmstrip, aiFilterPlus, aiFilterXmark, aiFilter, aiFingerprint, aiFirefox, aiFlagCheckered, aiFlag, aiFlask, aiFloppyDisk, aiFolderImage, aiFolderMin, aiFolderOpen, aiFolderPlus, aiFolder, aiForward, aiFrame, aiG, aiGamepad, aiGauge, aiGear, aiGift, aiGithub, aiGlass, aiGlobe, aiGooglePlay, aiGrid, aiGripDotsH, aiGripDotsV, aiGripDots, aiGripLines, aiH, aiHeading1, aiHeading2, aiHeading3, aiHeading4, aiHeading5, aiHeading6, aiHeadset, aiHeartCrack, aiHeartHalf, aiHeart, aiHorizontalLine, aiHourglassEmpty, aiHourglassEnd, aiHourglassHalf, aiHourglassStart, aiHouse, aiI, aiIcons, aiIdCardSlash, aiIdCard, aiImage, aiInput, aiInstagram, aiItalic, aiJ, aiJesterHat, aiK, aiKey, aiKeyboardBrightnessHigh, aiKeyboardBrightnessLow, aiKeyboard, aiKite, aiL, aiLaptop, aiLaravel, aiLayersPlus, aiLayers, aiLifeRing, aiLightbulbOn, aiLightbulb, aiLine, aiLinkedin, aiListBarChart, aiListChecksXmark, aiListChecks, aiListClock, aiListOrderedClock, aiListOrdered, aiList, aiLoader, aiLocationPinDot, aiLocationPinSlash, aiLocationPin, aiLocationPinsRoute, aiLockOpen, aiLock, aiM, aiMacosFinder, aiMagnifyingGlassMin, aiMagnifyingGlassPlus, aiMagnifyingGlass, aiMegaphone, aiMessagePen, aiMessageSmile, aiMessageText, aiMessage, aiMicrochip, aiMicrophoneSlash, aiMicrophone, aiMin, aiMoonCloud, aiMoon, aiMoped, aiMusicList, aiMusicPause, aiMusic, aiN, aiNetwork, aiNext, aiNotes, aiNumpad, aiO, aiOption, aiOrderAlphabeticalAsc, aiOrderAlphabeticalDesc, aiOrderNumericalAsc, aiOrderNumericalDesc, aiP, aiPager, aiPaperPlane, aiPaper, aiParachuteBox, aiParagraph, aiPassword, aiPatreon, aiPause, aiPenToSquare, aiPen, aiPeopleCircle, aiPeopleXmark, aiPeople, aiPersonClock, aiPersonGear, aiPersonHeadset, aiPersonList, aiPersonLock, aiPersonPlus, aiPersonXmark, aiPerson, aiPhoneArrowBounceLeft, aiPhoneArrowBounceRight, aiPhoneArrowDownLeftProhibited, aiPhoneArrowDownLeft, aiPhoneArrowRight, aiPhoneArrowUpRightProhibited, aiPhoneArrowUpRight, aiPhoneClock, aiPhoneGear, aiPhoneHangup, aiPhoneList, aiPhoneOffice, aiPhoneVolume, aiPhoneXmark, aiPhone, aiPlane, aiPlanetRinged, aiPlateUtensils, aiPlayPause, aiPlay, aiPlus, aiPound, aiPower, aiPrevious, aiPrinter, aiProhibited, aiPuzzlePiece, aiQ, aiQuote, aiR, aiReact, aiReceipt, aiRecordStop, aiRecord, aiRectangleP, aiRedo, aiRepeatOnce, aiRepeat, aiRoad, aiRobot, aiRocket, aiS, aiSafari, aiScouting, aiServer, aiShareNodes, aiShare, aiShieldKeyhole, aiShieldPlus, aiShieldXmark, aiShield, aiShoePrints, aiShoppingCart, aiShuffle, aiSidebarLeft, aiSidebarRight, aiSignalFair, aiSignalGood, aiSignalModerate, aiSignalSlash, aiSignalStrong, aiSignalWeak, aiSignature, aiSimCard, aiSippy, aiSliders, aiSmartphoneArrowRight, aiSmartphoneHinge, aiSmartphone, aiSnowflake, aiSparkle, aiSparkles, aiSpeakerGrill, aiSpinnerThird, aiSpinner, aiSpy, aiSquareCheck, aiSquareDashed, aiSquareGum, aiSquare, aiStarHalf, aiStar, aiStarscout, aiStop, aiStopwatch, aiStore, aiStrikethrough, aiStudio384, aiSubscript, aiSunCloud, aiSun, aiSunrise, aiSunset, aiSuperscript, aiSwatchbook, aiT, aiTableCellMerge, aiTableClock, aiTableColumnInsertLeft, aiTableColumnInsertRight, aiTableColumnMin, aiTableHeaderCell, aiTableHeaderColumn, aiTableHeaderRow, aiTableMin, aiTableRowInsertBottom, aiTableRowInsertTop, aiTableRowMin, aiTable, aiTagGear, aiTagPlus, aiTag, aiTeams, aiTent, aiTerminal, aiThermometerEmpty, aiThermometerFull, aiThermometerHalf, aiThreads, aiThumbtackSlash, aiThumbtack, aiTicket, aiTiktok, aiToast, aiToggleOff, aiToggleOn, aiTowerBroadcast, aiTrainTrack, aiTranslate, aiTrashCan, aiTree, aiTrekkingBackpack, aiTriangleDashed, aiTriangleExclamation, aiTriangle, aiTrophy, aiTruckPickup, aiTruckTow, aiTwitter, aiU, aiUmbrella, aiUnderline, aiUndo, aiUniversalAccess, aiV, aiValkyrieSword, aiVideo, aiVirtualReality, aiVisualStudio, aiVoicemail, aiVolume0, aiVolume1, aiVolume2, aiVolume3, aiVolumeSlash, aiW, aiWallet, aiWallpaper, aiWaveform, aiWebhooksClock, aiWebhooks, aiWind, aiWindow, aiWindows, aiX, aiXbox, aiXmark, aiY, aiYealink, aiZ } from '@studio384/amicons';
+import { ai0, ai1, ai2, ai3, ai4, ai5, ai6, ai7, ai8, ai9, aiAGum, aiA, aiAddressBook, aiAlarmClock, aiAlbum, aiAlignCenter, aiAlignContentCenter, aiAlignContentEnd, aiAlignContentStart, aiAlignJustify, aiAlignLeft, aiAlignRight, aiAmicons, aiAngleDown, aiAngleLeft, aiAngleRight, aiAngleUp, aiAnglesX, aiAnglesY, aiAppleAppStore, aiApple, aiArrowDownArrowUp, aiArrowDownFromCloud, aiArrowDownShortWide, aiArrowDownToLine, aiArrowDownWideShort, aiArrowDown, aiArrowLeftArrowRight, aiArrowLeftFromBracket, aiArrowLeftToBracket, aiArrowLeftToLine, aiArrowLeft, aiArrowPointer, aiArrowRightFromBracket, aiArrowRightFromFile, aiArrowRightFromSmartphone, aiArrowRightProhibited, aiArrowRightToBracketClock, aiArrowRightToBracket, aiArrowRightToFile, aiArrowRightToLine, aiArrowRight, aiArrowRotateLeft, aiArrowRotateRight, aiArrowSplitRight, aiArrowSplitUpAndRight, aiArrowUpRightFromSquare, aiArrowUpShortWide, aiArrowUpToCloud, aiArrowUpToLine, aiArrowUpWideShort, aiArrowUp, aiArrowsDownLeftRightUpCenter, aiArrowsRotateRight, aiArrowsUpRightAndDownLeftFromCenter, aiArrowsUpRightAndDownLeftToCenter, aiAsterisk, aiAt, aiAzure, aiB, aiBackspace, aiBackward, aiBarsStaggered, aiBarsUneven, aiBars, aiBatteryCharging, aiBatteryEmpty, aiBatteryExclamation, aiBatteryFull, aiBatteryHalf, aiBatteryLow, aiBatteryQuarter, aiBatterySlash, aiBatteryThreeQuarter, aiBeer, aiBellRing, aiBell, aiBicycle, aiBlf, aiBluesky, aiBold, aiBolt, aiBookBookmark, aiBookOpen, aiBook, aiBoxArchive, aiBoxOpenFull, aiBox, aiBracketsCurly, aiBroom, aiBug, aiBuilding, aiBurgerGlass, aiC, aiCalculator, aiCalendarArrowToDay, aiCalendarClock, aiCalendarDay, aiCalendarRangeClock, aiCalendarRange, aiCalendarStars, aiCalendarWeek, aiCalendar, aiCamera, aiCampfire, aiCarSide, aiCar, aiChainSlash, aiChain, aiChalkboardPerson, aiChangeWindows, aiChartPie, aiCheck, aiChevronDown, aiChevronLeft, aiChevronRight, aiChevronUp, aiChrome, aiCircleCheck, aiCircleDashed, aiCircleExclamation, aiCircleHalfInner, aiCircleHalf, aiCircleInfo, aiCirclePerson, aiCirclePlus, aiCircleQuestion, aiCircleRadio, aiCircleXmark, aiCircle, aiCity, aiClipboard, aiClockPause, aiClockRotateLeft, aiClockSlash, aiClock, aiCloudDrizzle, aiCloudFog, aiCloudHail, aiCloudLightning, aiCloudMoon, aiCloudRain, aiCloudSnow, aiCloudSoftphone, aiCloudSun, aiCloud, aiCodeBranchUp, aiCodeBranch, aiCode, aiCodeblock, aiCoin, aiColumns2, aiColumns3, aiCommand, aiCompactDisc, aiCompare, aiCompassDrafting, aiCompass, aiCompress, aiComputerMouseScrollWheel, aiComputerMouse, aiCopy, aiCreditCard, aiCrop, aiCursor, aiD, aiDevices, aiDiagram, aiDiamonds, aiDiceFive, aiDiceFour, aiDiceOne, aiDiceSix, aiDiceThree, aiDiceTwo, aiDice, aiDiscord, aiDisplayCam, aiDisplay, aiDollar, aiDoor, aiDroplet, aiE, aiEarth, aiEclipse, aiEdge, aiEllipsisH, aiEllipsisV, aiEnvelopeOpen, aiEnvelope, aiEthernet, aiEuro, aiExpandRectangle, aiExpand, aiExport, aiEyeSlash, aiEye, aiF, aiFacebookMessenger, aiFacebook, aiFanvil, aiFastBackward, aiFastForward, aiFax, aiFileAudio, aiFileExcel, aiFilePowerpoint, aiFileText, aiFileWord, aiFileZip, aiFile, aiFilesList, aiFiles, aiFilmstrip, aiFilterPlus, aiFilterXmark, aiFilter, aiFingerprint, aiFirefox, aiFlagCheckered, aiFlag, aiFlask, aiFloppyDisk, aiFolderImage, aiFolderMin, aiFolderOpen, aiFolderPlus, aiFolder, aiForward, aiFrame, aiG, aiGamepad, aiGauge, aiGear, aiGift, aiGithub, aiGlass, aiGlobe, aiGooglePlay, aiGrid, aiGripDotsH, aiGripDotsV, aiGripDots, aiGripLines, aiH, aiHeading1, aiHeading2, aiHeading3, aiHeading4, aiHeading5, aiHeading6, aiHeadset, aiHeartCrack, aiHeartHalf, aiHeart, aiHorizontalLine, aiHourglassEmpty, aiHourglassEnd, aiHourglassHalf, aiHourglassStart, aiHouse, aiI, aiIcons, aiIdCardSlash, aiIdCard, aiImage, aiInput, aiInstagram, aiItalic, aiJ, aiJesterHat, aiK, aiKey, aiKeyboardBrightnessHigh, aiKeyboardBrightnessLow, aiKeyboard, aiKite, aiL, aiLaptop, aiLaravel, aiLayersPlus, aiLayers, aiLifeRing, aiLightbulbOn, aiLightbulb, aiLine, aiLinkedin, aiListBarChart, aiListChecksXmark, aiListChecks, aiListClock, aiListOrderedClock, aiListOrdered, aiList, aiLoader, aiLocationPinDot, aiLocationPinSlash, aiLocationPin, aiLocationPinsRoute, aiLockOpen, aiLock, aiM, aiMacosFinder, aiMagnifyingGlassMin, aiMagnifyingGlassPlus, aiMagnifyingGlass, aiMegaphone, aiMessagePen, aiMessageSmile, aiMessageText, aiMessage, aiMicrochip, aiMicrophoneSlash, aiMicrophone, aiMin, aiMoonCloud, aiMoon, aiMoped, aiMusicList, aiMusicPause, aiMusic, aiN, aiNetwork, aiNext, aiNotes, aiNumpad, aiO, aiOption, aiOrderAlphabeticalAsc, aiOrderAlphabeticalDesc, aiOrderNumericalAsc, aiOrderNumericalDesc, aiP, aiPager, aiPaperPlane, aiPaper, aiParachuteBox, aiParagraph, aiPassword, aiPatreon, aiPause, aiPenToSquare, aiPen, aiPeopleCircle, aiPeopleXmark, aiPeople, aiPersonClock, aiPersonGear, aiPersonHeadset, aiPersonList, aiPersonLock, aiPersonPlus, aiPersonXmark, aiPerson, aiPhoneArrowBounceLeft, aiPhoneArrowBounceRight, aiPhoneArrowDownLeftProhibited, aiPhoneArrowDownLeft, aiPhoneArrowRight, aiPhoneArrowUpRightProhibited, aiPhoneArrowUpRight, aiPhoneClock, aiPhoneGear, aiPhoneHangup, aiPhoneList, aiPhoneOffice, aiPhoneVolume, aiPhoneXmark, aiPhone, aiPlane, aiPlanetRinged, aiPlateUtensils, aiPlayPause, aiPlay, aiPlus, aiPound, aiPower, aiPrevious, aiPrinter, aiProhibited, aiPuzzlePiece, aiQ, aiQuote, aiR, aiReact, aiReceipt, aiRecordStop, aiRecord, aiRectangleP, aiRedo, aiRepeatOnce, aiRepeat, aiRoad, aiRobot, aiRocket, aiS, aiSafari, aiScouting, aiServer, aiShareNodes, aiShare, aiShieldKeyhole, aiShieldPlus, aiShieldXmark, aiShield, aiShoePrints, aiShoppingCart, aiShuffle, aiSidebarLeft, aiSidebarRight, aiSignalFair, aiSignalGood, aiSignalModerate, aiSignalSlash, aiSignalStrong, aiSignalWeak, aiSignature, aiSimCard, aiSippy, aiSliders, aiSmartphoneArrowRight, aiSmartphoneHinge, aiSmartphone, aiSnowflake, aiSparkle, aiSparkles, aiSpeakerGrill, aiSpinnerThird, aiSpinner, aiSpy, aiSquareCheck, aiSquareDashed, aiSquareGum, aiSquare, aiStarHalf, aiStarShooting, aiStar, aiStarscout, aiStop, aiStopwatch, aiStore, aiStrikethrough, aiStudio384, aiSubscript, aiSunCloud, aiSun, aiSunrise, aiSunset, aiSuperscript, aiSwatchbook, aiT, aiTableCellMerge, aiTableClock, aiTableColumnInsertLeft, aiTableColumnInsertRight, aiTableColumnMin, aiTableHeaderCell, aiTableHeaderColumn, aiTableHeaderRow, aiTableMin, aiTableRowInsertBottom, aiTableRowInsertTop, aiTableRowMin, aiTable, aiTagGear, aiTagPlus, aiTag, aiTeams, aiTelegram, aiTent, aiTerminal, aiThermometerEmpty, aiThermometerFull, aiThermometerHalf, aiThreads, aiThumbtackSlash, aiThumbtack, aiTicket, aiTiktok, aiToast, aiToggleOff, aiToggleOn, aiTowerBroadcast, aiTrainTrack, aiTranslate, aiTrashCan, aiTree, aiTrekkingBackpack, aiTriangleDashed, aiTriangleExclamation, aiTriangle, aiTrophy, aiTruckPickup, aiTruckTow, aiTwitter, aiU, aiUmbrella, aiUnderline, aiUndo, aiUniversalAccess, aiV, aiValkyrieSword, aiVideo, aiVimeo, aiVirtualReality, aiVisualStudio, aiVoicemail, aiVolume0, aiVolume1, aiVolume2, aiVolume3, aiVolumeSlash, aiW, aiWallet, aiWallpaper, aiWaveform, aiWebhooksClock, aiWebhooks, aiWhatsapp, aiWind, aiWindow, aiWindows, aiX, aiXbox, aiXmark, aiY, aiYealink, aiYoutube, aiZ } from '@studio384/amicons';
 
 const icons = [
   {
@@ -1302,6 +1302,13 @@ const icons = [
     tags: ["random","chance"],
     slug: 'dice',
     icon: aiDice
+  },
+  {
+    component: 'aiDiscord',
+    categories: ["brands","social"],
+    tags: [],
+    slug: 'discord',
+    icon: aiDiscord
   },
   {
     component: 'aiDisplayCam',
@@ -3110,6 +3117,13 @@ const icons = [
     icon: aiStarHalf
   },
   {
+    component: 'aiStarShooting',
+    categories: ["science"],
+    tags: ["falling star","star"],
+    slug: 'star-shooting',
+    icon: aiStarShooting
+  },
+  {
     component: 'aiStar',
     categories: ["science","shapes","social"],
     tags: ["favorite"],
@@ -3118,8 +3132,8 @@ const icons = [
   },
   {
     component: 'aiStarscout',
-    categories: ["science","brands"],
-    tags: ["falling star","star"],
+    categories: ["brands"],
+    tags: [],
     slug: 'starscout',
     icon: aiStarscout
   },
@@ -3332,6 +3346,13 @@ const icons = [
     tags: ["microsoft","communication","office","social"],
     slug: 'teams',
     icon: aiTeams
+  },
+  {
+    component: 'aiTelegram',
+    categories: ["brands","social"],
+    tags: [],
+    slug: 'telegram',
+    icon: aiTelegram
   },
   {
     component: 'aiTent',
@@ -3572,6 +3593,13 @@ const icons = [
     icon: aiVideo
   },
   {
+    component: 'aiVimeo',
+    categories: ["brands","social"],
+    tags: [],
+    slug: 'vimeo',
+    icon: aiVimeo
+  },
+  {
     component: 'aiVirtualReality',
     categories: ["devices"],
     tags: ["mixed reality","headset","augmented reality"],
@@ -3670,6 +3698,13 @@ const icons = [
     icon: aiWebhooks
   },
   {
+    component: 'aiWhatsapp',
+    categories: ["brands","social"],
+    tags: ["meta"],
+    slug: 'whatsapp',
+    icon: aiWhatsapp
+  },
+  {
     component: 'aiWind',
     categories: ["weather","energy"],
     tags: ["breeze","windy"],
@@ -3724,6 +3759,13 @@ const icons = [
     tags: ["phone"],
     slug: 'yealink',
     icon: aiYealink
+  },
+  {
+    component: 'aiYoutube',
+    categories: ["brands","social"],
+    tags: [],
+    slug: 'youtube',
+    icon: aiYoutube
   },
   {
     component: 'aiZ',
